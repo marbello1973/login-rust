@@ -1,0 +1,15 @@
+{
+  "name": "cubo",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "cubo_bg.wasm",
+    "cubo.js",
+    "cubo.d.ts"
+  ],
+  "main": "cubo.js",
+  "types": "cubo.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
